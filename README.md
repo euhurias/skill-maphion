@@ -35,16 +35,18 @@ Dentro do Claude Code, rode um comando de cada vez:
 
 ```
 /plugin marketplace add euhurias/skill-maphion
-/plugin install maphion@mapas-de-estudo
+/plugin install maphion@maphion
 ```
 
 O plugin `maphion` traz as cinco skills. Para instalar só uma, troque o segundo comando:
 
 ```
-/plugin install lei-seca@mapas-de-estudo
+/plugin install lei-seca@maphion
 ```
 
-Os nomes são `mapas-de-estudo`, `lei-seca`, `cronograma-de-estudos`, `flashcards-anki` e `corretor-de-discursiva`. Escolha o pacote ou as separadas, não os dois: a mesma skill apareceria repetida. Quem já tinha o `mapas-de-estudo` pode rodar `/plugin uninstall mapas-de-estudo@mapas-de-estudo` antes de instalar o pacote.
+Os nomes são `mapas-de-estudo`, `lei-seca`, `cronograma-de-estudos`, `flashcards-anki` e `corretor-de-discursiva`. Escolha o pacote ou as separadas, não os dois: a mesma skill apareceria repetida.
+
+Se você instalou antes de o nome mudar para `maphion`, rode `/plugin marketplace remove mapas-de-estudo` e depois os dois comandos acima.
 
 Se a skill não aparecer, reinicie o Claude Code.
 
