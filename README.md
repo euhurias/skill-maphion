@@ -30,7 +30,7 @@ Escolha a opção que combina com o Claude que você usa. Na instalação e na l
 
 ### Claude no navegador ou no aplicativo
 
-1. Baixe o arquivo [`mapas-de-estudo.zip`](https://github.com/euhurias/skill-publicada-no-github/raw/main/mapas-de-estudo.zip). Não descompacte.
+1. Baixe o arquivo [`mapas-de-estudo.zip`](https://github.com/euhurias/skill-maphion/raw/main/mapas-de-estudo.zip). Não descompacte.
 2. No Claude, abra **Settings > Capabilities** e ligue **Code execution and file creation** (em algumas contas, **Create and edit files**).
 3. Abra [claude.ai/plugins](https://claude.ai/plugins), clique em **Add** e depois em **Upload plugin**. Se a sua conta ainda mostra **Customize** no menu, vá em **Customize > Skills**, clique em **+**, em **Create skill** e em **Upload a skill**.
 4. Envie o ZIP e confira se a skill aparece ligada na [sua lista de skills](https://claude.ai/customize/skills/yours).
@@ -42,7 +42,7 @@ Os nomes dos menus podem mudar. A [ajuda oficial](https://support.claude.com/en/
 Dentro do Claude Code, rode um comando de cada vez:
 
 ```
-/plugin marketplace add euhurias/skill-publicada-no-github
+/plugin marketplace add euhurias/skill-maphion
 /plugin install mapas-de-estudo@mapas-de-estudo
 ```
 
@@ -51,9 +51,9 @@ Se a skill não aparecer, reinicie o Claude Code.
 ### Claude Code, cópia manual
 
 ```bash
-git clone https://github.com/euhurias/skill-publicada-no-github.git
+git clone https://github.com/euhurias/skill-maphion.git
 mkdir -p ~/.claude/skills
-cp -r skill-publicada-no-github/skills/mapas-de-estudo ~/.claude/skills/
+cp -r skill-maphion/skills/mapas-de-estudo ~/.claude/skills/
 ```
 
 ## Requisitos
