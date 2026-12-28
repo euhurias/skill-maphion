@@ -1,0 +1,14 @@
+{
+  "name": "mapas-de-estudo",
+  "description": "Skill que cria PDF de mapas de estudo para concurso",
+  "owner": {
+    "name": "euhurias"
+  },
+  "plugins": [
+    {
+      "name": "mapas-de-estudo",
+      "source": "./",
+      "description": "Cria PDF de mapas de estudo para concurso, um assunto por página A4"
+    }
+  ]
+}

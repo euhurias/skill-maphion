@@ -1,0 +1,79 @@
+CAPA: Mapas ▪ Bacen 2027
+SUB: Auditor, Perfil 3: Inteligência de Dados
+FAIXA: BACEN 2027 ▪ PERFIL 3
+INTRO: Só os assuntos que o edital do Bacen cobra e que os outros concursos não cobrem.
+## 1. Engenharia, integração e processamento de dados
+@ ETL, ELT e CDC | Como o dado sai da fonte e chega ao destino
+C: **ETL** transforma antes de carregar. **ELT** carrega bruto e transforma dentro do destino.
+F: Extrair > Transformar > Carregar
+I: A letra T muda de lugar. Muda também onde fica o custo de processamento.
+K: Extração :: **Completa**: lê tudo, simples e pesada. ; **Incremental**: só o que mudou. ; Usa marca d'água (data ou id).
+K: CDC :: Captura inserção, alteração e exclusão. ; **Por log**: lê o log de transações, impacto baixo. ; Por gatilho: pesa na origem.
+K: Carga :: **Append**: só acrescenta. ; **Overwrite**: substitui. ; **Upsert/merge**: atualiza ou insere pela chave.
+K: Validação :: **Reconciliação**: compara contagens e somas entre origem e destino. ; Rejeitados vão para quarentena.
+S: Origem > Staging > Destino
+E: 1.000 lidos, 50 rejeitados e 30 duplicados: **920 carregados**. A FGV cobra essa conta.
+P: Extração por data de atualização detecta exclusões. || Linha apagada some da origem. Precisa de **CDC por log** ou exclusão lógica.
+M: Onde transforma? ; Carga total ou incremental? ; Há exclusões? ; Os totais batem?
+L: ETL = DW, dado sensível tratado antes ; ELT = nuvem e data lake ; Staging = área temporária ; SCD tipo 2 = nova linha, guarda histórico
+X: ELT guarda o bruto. ; CDC por log pesa pouco. ; Upsert exige chave.
+
+@ Orquestração, Airflow e DataOps | Pipeline que roda na ordem e se recupera
+C: Orquestrar é definir **ordem, agenda, dependência e nova tentativa** das tarefas.
+F: DAG > Task > Run
+I: O Airflow coordena o trabalho. Quem processa o volume é o Spark ou o banco.
+K: Airflow :: **DAG**: grafo dirigido e sem ciclos. ; **Operator**: modelo de tarefa. ; **Sensor**: espera uma condição. ; **XCom**: troca dados pequenos.
+K: Idempotência :: Rodar de novo gera o **mesmo resultado**. ; Use sobrescrita de partição ou merge. ; Append puro duplica.
+K: Observabilidade :: **Logs**: o que aconteceu. ; **Métricas**: quanto. ; **Rastros**: por onde passou. ; **Alertas**: quando agir.
+K: Resiliência :: Retry com espera crescente. ; Checkpoint. ; **Dead letter queue** para mensagem com defeito.
+S: Agendar > Executar > Monitorar
+E: A tarefa falhou após gravar metade. Com overwrite da partição do dia, basta **reexecutar**.
+P: No Airflow, a DAG pode ter ciclo se houver condição de parada. || DAG é **acíclica** por definição. Não existe ciclo.
+M: Qual a dependência? ; Posso repetir? ; Quem é avisado? ; Como faço o backfill?
+L: Backfill = executar datas passadas ; Catchup = roda intervalos pendentes ; DataOps = DevOps aplicado a dados ; SLA = prazo acordado
+X: Sensor espera. ; XCom é para pouco dado. ; Idempotente pode repetir.
+
+@ Kafka, APIs e formatos | Mensagens, eventos e arquivos
+C: O **Kafka** é um log distribuído de eventos. O consumidor lê e a mensagem **continua lá** até vencer a retenção.
+F: Produtor > Tópico > Consumidor
+I: A ordem só é garantida dentro da mesma partição.
+K: Kafka :: Tópico se divide em **partições**. ; **Offset**: posição na partição. ; **Broker**: servidor. ; Mesma chave, mesma partição.
+K: Consumer group :: Cada partição vai para **um** consumidor do grupo. ; Consumidor além do número de partições fica ocioso.
+K: API REST :: **GET** lê. **POST** cria. ; **PUT** substitui, idempotente. ; **PATCH** altera parte. ; Sem estado no servidor.
+K: Formatos :: **CSV**: texto, sem tipos. ; **JSON/XML**: semiestruturado. ; **Parquet**: colunar, com esquema. ; **Avro**: por linha.
+S: Fila > Tópico > Grupo
+E: 6 partições e 8 consumidores no mesmo grupo: **2 ficam ociosos**.
+P: O Kafka apaga a mensagem assim que ela é consumida. || Quem apaga é a **retenção** (tempo ou tamanho), não a leitura.
+M: Fila ou pub/sub? ; Preciso de ordem? ; Qual a chave? ; Leitura por coluna?
+L: Fila = um consumidor recebe ; Pub/sub = todos os assinantes ; At least once = pode duplicar ; Exactly once = processa uma vez
+X: Parquet é colunar. ; Offset é por partição. ; PUT é idempotente.
+
+@ Spark e Hadoop | Processamento distribuído
+C: O Spark prefere a **memória** e monta um plano antes de rodar. O MapReduce grava em **disco** entre as fases.
+F: Transformação > DAG > Ação
+I: Transformação não executa nada. Só a ação dispara o trabalho.
+K: Hadoop :: **HDFS**: blocos replicados (padrão 3). ; **MapReduce**: map, shuffle, reduce. ; **YARN**: recursos. ; **Hive**: SQL.
+K: Spark :: **RDD**: imutável, usa linhagem. ; **DataFrame**: esquema e Catalyst. ; **Driver** coordena, **executors** rodam.
+K: Operações :: **Estreitas**: map, filter. ; **Largas**: groupBy, join, com **shuffle**. ; **Ações**: count, collect, write.
+K: Desempenho :: Evitar shuffle. ; **Broadcast join** com tabela pequena. ; coalesce reduz partições sem shuffle total.
+S: Ler > Transformar > Agir
+E: Bloco de 128 MB: arquivo de 500 MB ocupa **4 blocos**; com réplica 3, são **12 cópias**.
+P: O filter do Spark executa assim que a linha é lida. || Avaliação **preguiçosa**: espera count, collect ou write.
+M: É transformação ou ação? ; Há shuffle? ; Tabela pequena? ; Cabe no driver?
+L: NameNode = metadados ; DataNode = blocos ; cache/persist = reaproveita resultado ; Skew = partição desigual
+X: collect vai ao driver. ; reduceByKey antes de groupByKey. ; YARN é recurso.
+
+@ Computação em nuvem | Serviço, implantação e custo
+C: Nuvem entrega recurso **sob demanda, medido e elástico**, por rede.
+F: IaaS > PaaS > SaaS
+I: Quanto mais abaixo no fluxo, menos o cliente administra.
+K: Serviço :: **IaaS**: VM, rede, disco. ; **PaaS**: plataforma para o seu código. ; **SaaS**: programa pronto. ; **FaaS**: função por evento.
+K: Implantação :: **Pública**, **privada**, **comunitária**. ; **Híbrida**: une nuvens distintas com portabilidade.
+K: Continuidade :: **RTO**: tempo máximo parado. ; **RPO**: perda máxima de dados. ; Várias zonas: alta disponibilidade.
+K: Responsabilidade :: Provedor: segurança **da** nuvem. ; Cliente: segurança **na** nuvem. ; Dado e acesso são sempre do cliente.
+S: Contratar > Escalar > Medir
+E: Backup a cada 6 horas: **RPO de até 6 horas**. Isso nada diz sobre o tempo de volta.
+P: Escalar na horizontal é pôr mais memória na máquina. || Isso é **vertical**. Horizontal acrescenta máquinas.
+M: Quem cuida do sistema? ; RTO ou RPO? ; Horizontal ou vertical? ; Há dado pessoal?
+L: Elasticidade = sobe e desce com a carga ; Serverless = sem gerir servidor ; Lock-in = dependência do fornecedor ; Objeto = dado não estruturado
+X: RTO é tempo. ; RPO é dado. ; Serverless tem servidor.
