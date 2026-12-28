@@ -1,8 +1,8 @@
-# Mapas de estudo
+![Capa do Memorix: três elefantes em forma de letra m, que ganham camadas de cor em 1, 7 e 21 dias](docs/capa.png)
+
+# Memorix
 
 Skill para o Claude que cria PDFs de mapas de estudo para concurso, com um assunto por página A4.
-
-![Capa da skill com três mapas de exemplo](docs/capa.png)
 
 Você pede o assunto ou envia o edital. O Claude escreve o conteúdo, e um script monta o PDF com capa, índice e um mapa por página. Veja o [PDF de exemplo](docs/exemplo.pdf), com 5 mapas de engenharia de dados.
 
@@ -26,7 +26,7 @@ Você pede o assunto ou envia o edital. O Claude escreve o conteúdo, e um scrip
 
 ## Como instalar
 
-Escolha a opção que combina com o Claude que você usa.
+Escolha a opção que combina com o Claude que você usa. Na instalação e na lista de skills, o Memorix aparece com o nome técnico `mapas-de-estudo`.
 
 ### Claude no navegador ou no aplicativo
 
@@ -107,7 +107,7 @@ Para mudar cores e tamanhos, edite [`mapa.css`](skills/mapas-de-estudo/assets/ma
 ## O que há no repositório
 
 ```
-.claude-plugin/              dados para instalar pelo Claude Code
+.claude-plugin/              ícone e dados para instalar pelo Claude Code
 docs/                        imagens e PDF de exemplo
 mapas-de-estudo.zip          pacote para enviar ao Claude
 skills/mapas-de-estudo/
