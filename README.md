@@ -1,6 +1,6 @@
-![Capa do Memorix: três elefantes em forma de letra m, que ganham camadas de cor em 1, 7 e 21 dias](docs/capa.png)
+![Capa do Maphion: três elefantes em forma de letra m, que ganham camadas de cor em 1, 7 e 21 dias](docs/capa.png)
 
-# Memorix
+# Maphion
 
 Skill para o Claude que cria PDFs de mapas de estudo para concurso, com um assunto por página A4.
 
@@ -26,7 +26,7 @@ Você pede o assunto ou envia o edital. O Claude escreve o conteúdo, e um scrip
 
 ## Como instalar
 
-Escolha a opção que combina com o Claude que você usa. Na instalação e na lista de skills, o Memorix aparece com o nome técnico `mapas-de-estudo`.
+Escolha a opção que combina com o Claude que você usa. Na instalação e na lista de skills, o Maphion aparece com o nome técnico `mapas-de-estudo`.
 
 ### Claude no navegador ou no aplicativo
 
