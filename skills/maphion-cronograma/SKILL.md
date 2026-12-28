@@ -1,5 +1,5 @@
 ---
-name: cronograma-de-estudos
+name: maphion-cronograma
 description: Monta e refaz cronograma de estudos para concurso em PDF, semana a semana, com as horas de cada dia, o peso das disciplinas, folgas e revisões em 1, 7 e 21 dias. Use quando o pedido for cronograma, plano ou planejamento de estudos, "organiza minha semana até a prova", "perdi uns dias, refaz" ou "dá tempo de estudar tudo?", mesmo que a palavra skill não apareça. Não use para agenda de trabalho ou de reuniões.
 ---
 

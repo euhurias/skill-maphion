@@ -13,15 +13,15 @@ def carrega(caminho):
     return m
 
 
-vig = carrega('lei-seca/scripts/lei_vigente.py')
-lei = carrega('lei-seca/scripts/gera_lei.py')
-cron = carrega('cronograma-de-estudos/scripts/cronograma.py')
-anki = carrega('flashcards-anki/scripts/gera_cartoes.py')
+vig = carrega('maphion-lei-seca/scripts/lei_vigente.py')
+lei = carrega('maphion-lei-seca/scripts/gera_lei.py')
+cron = carrega('maphion-cronograma/scripts/cronograma.py')
+anki = carrega('maphion-flashcards/scripts/gera_cartoes.py')
 le = lambda c: (S / c).read_text(encoding='utf-8')
 
 
 class LeiSeca(unittest.TestCase):
-    treino, oficial = le('lei-seca/references/exemplo.txt'), le('lei-seca/references/exemplo-lei.txt')
+    treino, oficial = le('maphion-lei-seca/references/exemplo.txt'), le('maphion-lei-seca/references/exemplo-lei.txt')
 
     def test_tira_texto_revogado_e_notas(self):
         t = vig.limpa('<p>Art. 1º Novo.<a>(Redação dada pela Lei nº 1 (um), de 2020)</a></p><p><strike><span>Art. 2º Velho.</strike></span></p>'
@@ -45,7 +45,7 @@ class LeiSeca(unittest.TestCase):
 
 
 class Cronograma(unittest.TestCase):
-    texto, inicio = le('cronograma-de-estudos/references/exemplo.txt'), date(2027, 1, 4)
+    texto, inicio = le('maphion-cronograma/references/exemplo.txt'), date(2027, 1, 4)
 
     def test_respeita_horas_folgas_e_revisoes(self):
         p = cron.le(self.texto)
@@ -84,7 +84,7 @@ class Cronograma(unittest.TestCase):
 
 class Flashcards(unittest.TestCase):
     def test_usa_o_arquivo_do_maphion(self):
-        r = anki.cartoes(le('mapas-de-estudo/references/exemplo.txt'))
+        r = anki.cartoes(le('maphion-mapas/references/exemplo.txt'))
         self.assertEqual(len(r), 30)
         self.assertEqual(len({f for _, f, _ in r}), 30)
 

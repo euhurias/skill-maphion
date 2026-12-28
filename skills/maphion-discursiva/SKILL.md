@@ -1,5 +1,5 @@
 ---
-name: corretor-de-discursiva
+name: maphion-discursiva
 description: Corrige discursiva, redação, parecer, estudo de caso ou peça técnica de concurso pelos critérios do edital, com nota estimada, erros marcados no texto e um plano do que melhorar primeiro. Use quando a pessoa enviar um texto ou a foto da folha e pedir correção, nota, "o que a banca descontaria" ou ajuda para melhorar a discursiva, mesmo que a palavra skill não apareça. Não use para redação do Enem, trabalho acadêmico nem para escrever o texto no lugar da pessoa.
 ---
 

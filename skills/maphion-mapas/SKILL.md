@@ -1,5 +1,5 @@
 ---
-name: mapas-de-estudo
+name: maphion-mapas
 description: Cria PDF de mapas de estudo para concurso, um assunto por página A4, no visual colorido do Mapa da Vaga (conceito-chave, síntese, pegadinha, passo mental, revisão em 1, 7 e 21 dias). Use sempre que o pedido for mapa, mapa mental, mapa de estudo, resumo visual ou "no padrão dos meus mapas" para uma disciplina, tópico de edital ou concurso (ANPD, Receita Federal, Bacen, SimPIAUÍ/Copese e outros), mesmo que a palavra skill não apareça. Não use para caderno de questões, discursivas ou apostila longa.
 ---
 

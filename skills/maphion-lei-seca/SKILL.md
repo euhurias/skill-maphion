@@ -1,5 +1,5 @@
 ---
-name: lei-seca
+name: maphion-lei-seca
 description: Transforma artigos de lei em PDF de treino para concurso, com o texto oficial vigente, explicação em português claro, lacunas para completar, itens de certo ou errado com troca de palavras e gabarito. Use quando o pedido falar em lei seca, decorar artigo, treinar ou revisar uma lei, a Constituição ou um regulamento, "complete o artigo" ou "troca de palavras", mesmo que a palavra skill não apareça. Não use para parecer jurídico nem para caso real de alguém.
 ---
 

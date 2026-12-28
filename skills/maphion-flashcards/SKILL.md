@@ -1,5 +1,5 @@
 ---
-name: flashcards-anki
+name: maphion-flashcards
 description: Transforma mapas do Maphion, resumos, anotações ou PDF de estudo em flashcards prontos para importar no Anki, com baralho por disciplina. Use quando o pedido falar em flashcard, cartão, Anki, baralho ou "transforma meus mapas em perguntas", mesmo que a palavra skill não apareça. Não use para simulado ou lista de questões em PDF.
 ---
 
