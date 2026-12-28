@@ -117,6 +117,8 @@ skills/mapas-de-estudo/
   references/exemplo.txt     5 mapas prontos
 ```
 
-## Fontes
+## Licença
 
-As fontes Boogaloo e Patrick Hand usam a SIL Open Font License 1.1. Os textos das licenças estão em [`assets`](skills/mapas-de-estudo/assets).
+O projeto usa a [licença MIT](LICENSE): você pode usar, mudar, distribuir e vender, desde que mantenha o aviso de direitos autorais.
+
+As fontes Boogaloo e Patrick Hand têm licença própria, a SIL Open Font License 1.1. Os textos estão em [`assets`](skills/mapas-de-estudo/assets).
