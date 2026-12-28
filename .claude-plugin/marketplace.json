@@ -1,14 +1,146 @@
 {
   "name": "mapas-de-estudo",
-  "description": "Skill que cria PDF de mapas de estudo para concurso",
+  "description": "Maphion: skills do Claude para quem estuda para concurso",
   "owner": {
     "name": "euhurias"
   },
   "plugins": [
     {
+      "name": "maphion",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/mapas-de-estudo",
+        "./skills/lei-seca",
+        "./skills/cronograma-de-estudos",
+        "./skills/flashcards-anki",
+        "./skills/corretor-de-discursiva"
+      ],
+      "version": "1.0.0",
+      "description": "As cinco skills do Maphion para concurso: mapas de estudo, lei seca, cronograma, flashcards para o Anki e correção de discursiva.",
+      "author": {
+        "name": "euhurias"
+      },
+      "homepage": "https://github.com/euhurias/skill-maphion",
+      "repository": "https://github.com/euhurias/skill-maphion",
+      "license": "MIT",
+      "keywords": [
+        "concurso",
+        "estudo",
+        "lei-seca",
+        "anki",
+        "mapa-mental"
+      ]
+    },
+    {
       "name": "mapas-de-estudo",
       "source": "./",
-      "description": "Cria PDF de mapas de estudo para concurso, um assunto por página A4"
+      "strict": false,
+      "skills": [
+        "./skills/mapas-de-estudo"
+      ],
+      "version": "1.1.0",
+      "description": "Cria PDF de mapas de estudo para concurso, um assunto por página A4, no visual colorido do Mapa da Vaga (conceito-chave, síntese, pegadinha, passo mental, revisão em 1, 7 e 21 dias).",
+      "author": {
+        "name": "euhurias"
+      },
+      "homepage": "https://github.com/euhurias/skill-maphion",
+      "repository": "https://github.com/euhurias/skill-maphion",
+      "license": "MIT",
+      "keywords": [
+        "concurso",
+        "estudo",
+        "mapa-mental",
+        "pdf"
+      ]
+    },
+    {
+      "name": "lei-seca",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/lei-seca"
+      ],
+      "version": "1.0.0",
+      "description": "Transforma artigos de lei em PDF de treino para concurso, com o texto oficial vigente, explicação em português claro, lacunas para completar, itens de certo ou errado com troca de palavras e gabarito.",
+      "author": {
+        "name": "euhurias"
+      },
+      "homepage": "https://github.com/euhurias/skill-maphion",
+      "repository": "https://github.com/euhurias/skill-maphion",
+      "license": "MIT",
+      "keywords": [
+        "concurso",
+        "estudo",
+        "lei-seca",
+        "legislacao"
+      ]
+    },
+    {
+      "name": "cronograma-de-estudos",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/cronograma-de-estudos"
+      ],
+      "version": "1.0.0",
+      "description": "Monta e refaz cronograma de estudos para concurso em PDF, semana a semana, com as horas de cada dia, o peso das disciplinas, folgas e revisões em 1, 7 e 21 dias.",
+      "author": {
+        "name": "euhurias"
+      },
+      "homepage": "https://github.com/euhurias/skill-maphion",
+      "repository": "https://github.com/euhurias/skill-maphion",
+      "license": "MIT",
+      "keywords": [
+        "concurso",
+        "estudo",
+        "cronograma",
+        "planejamento"
+      ]
+    },
+    {
+      "name": "flashcards-anki",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/flashcards-anki"
+      ],
+      "version": "1.0.0",
+      "description": "Transforma mapas do Maphion, resumos, anotações ou PDF de estudo em flashcards prontos para importar no Anki, com baralho por disciplina.",
+      "author": {
+        "name": "euhurias"
+      },
+      "homepage": "https://github.com/euhurias/skill-maphion",
+      "repository": "https://github.com/euhurias/skill-maphion",
+      "license": "MIT",
+      "keywords": [
+        "concurso",
+        "estudo",
+        "anki",
+        "flashcards"
+      ]
+    },
+    {
+      "name": "corretor-de-discursiva",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/corretor-de-discursiva"
+      ],
+      "version": "1.0.0",
+      "description": "Corrige discursiva, redação, parecer, estudo de caso ou peça técnica de concurso pelos critérios do edital, com nota estimada, erros marcados no texto e um plano do que melhorar primeiro.",
+      "author": {
+        "name": "euhurias"
+      },
+      "homepage": "https://github.com/euhurias/skill-maphion",
+      "repository": "https://github.com/euhurias/skill-maphion",
+      "license": "MIT",
+      "keywords": [
+        "concurso",
+        "estudo",
+        "discursiva",
+        "redacao"
+      ]
     }
   ]
 }

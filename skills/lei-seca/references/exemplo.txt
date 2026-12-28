@@ -1,0 +1,25 @@
+LEI: LGPD (Lei nº 13.709/2018)
+FONTE: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
+DATA: 28/12/2026
+@ Art. 6º | Princípios do tratamento de dados
+R: Todo tratamento precisa de um **motivo informado** (finalidade), **combinar** com esse motivo (adequação) e usar **só o mínimo** de dados (necessidade). A pessoa consulta de graça e recebe informação clara. Segurança protege contra acesso indevido; prevenção age antes de o dano acontecer.
+T: Art. 6º As atividades de tratamento de dados pessoais deverão observar a {{boa-fé}} e os seguintes princípios:
+T: I - finalidade: realização do tratamento para propósitos {{legítimos, específicos, explícitos e informados}} ao titular, sem possibilidade de tratamento posterior de forma incompatível com essas finalidades;
+T: II - {{adequação}}: compatibilidade do tratamento com as finalidades informadas ao titular, de acordo com o contexto do tratamento;
+T: III - {{necessidade}}: limitação do tratamento ao {{mínimo necessário}} para a realização de suas finalidades, com abrangência dos dados pertinentes, proporcionais e não excessivos em relação às finalidades do tratamento de dados;
+T: IV - livre acesso: garantia, aos titulares, de consulta {{facilitada e gratuita}} sobre a forma e a duração do tratamento, bem como sobre a integralidade de seus dados pessoais;
+T: VII - {{segurança}}: utilização de medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão;
+T: VIII - {{prevenção}}: adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais;
+E: necessidade: limitação do tratamento ao mínimo necessário para a realização de suas finalidades | necessidade => adequação | Adequação é combinar com a finalidade informada. Mínimo de dados é necessidade.
+C: prevenção: adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais | Prevenção olha para o dano que ainda não aconteceu.
+E: livre acesso: garantia, aos titulares, de consulta facilitada e gratuita sobre a forma e a duração do tratamento | gratuita => onerosa | A consulta não pode ser cobrada.
+E: segurança: utilização de medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados | segurança => transparência | Transparência é informar com clareza, não proteger contra acesso.
+
+@ Art. 52 | Sanções administrativas
+R: A ANPD pode advertir, multar, divulgar a infração, bloquear ou eliminar os dados e suspender ou proibir o tratamento. A multa vai até **2% do faturamento**, com teto de **R$ 50 milhões por infração**. Antes de punir, precisa haver processo com **ampla defesa**.
+T: II - multa simples, de até {{2% (dois por cento)}} do {{faturamento}} da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no seu {{último exercício}}, excluídos os tributos, limitada, no total, a {{R$ 50.000.000,00 (cinquenta milhões de reais)}} por {{infração}};
+T: X - suspensão parcial do funcionamento do banco de dados a que se refere a infração pelo período máximo de {{6 (seis) meses}}, {{prorrogável por igual período}}, até a regularização da atividade de tratamento pelo controlador;
+T: § 1º As sanções serão aplicadas após procedimento administrativo que possibilite a oportunidade da {{ampla defesa}}, de forma {{gradativa, isolada ou cumulativa}}, de acordo com as peculiaridades do caso concreto e considerados os seguintes parâmetros e critérios:
+E: multa simples, de até 2% (dois por cento) do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no seu último exercício | 2% (dois por cento) => 4% (quatro por cento) | O percentual de 4% aparece no regulamento europeu, o GDPR.
+C: As sanções serão aplicadas após procedimento administrativo que possibilite a oportunidade da ampla defesa, de forma gradativa, isolada ou cumulativa | Uma sanção pode vir sozinha ou junto com outras.
+E: suspensão do exercício da atividade de tratamento dos dados pessoais a que se refere a infração pelo período máximo de 6 (seis) meses, prorrogável por igual período | prorrogável por igual período => vedada a prorrogação | Cabe prorrogação pelo mesmo tempo.

@@ -1,0 +1,20 @@
+PROVA: 2027-03-14
+HORAS: seg 2 ter 2 qua 2 qui 2 sex 1.5 sab 4 dom 0
+FOLGA: 2027-02-08 2027-02-09
+## Português | 2
+- Interpretação de texto | 4
+- Pontuação | 3
+- Crase e regência | 3
+- Concordância | 3
+## Direito Constitucional | 2
+- Direitos e garantias fundamentais | 5
+- Organização do Estado | 4
+- Poder Legislativo | 4
+## Banco de Dados | 3
+- Modelo relacional | 3
+- SQL: consultas e junções | 6
+- Transações e concorrência | 4
+- Data warehouse e ETL | 4
+## Raciocínio Lógico | 1
+- Proposições e conectivos | 3
+- Análise combinatória | 3

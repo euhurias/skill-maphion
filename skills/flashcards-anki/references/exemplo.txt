@@ -1,0 +1,7 @@
+CAPA: Mapas ▪ ANPD 2027
+## Proteção de dados
+@ Agentes de tratamento | Quem decide e quem executa
+C: O **controlador** decide sobre o tratamento. O **operador** trata os dados em nome dele.
+P: O encarregado é um dos agentes de tratamento. || Agentes são só o **controlador** e o **operador**.
+L: Controlador = quem toma as decisões ; Operador = quem trata em nome do controlador
+Q: Quem é o canal entre controlador, titulares e ANPD? || O **encarregado**

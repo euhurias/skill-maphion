@@ -1,0 +1,11 @@
+@page{size:A4;margin:14mm 17mm}*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 11.5pt/1.45 Onest,'DejaVu Sans',sans-serif;color:#1b1420}b,h1,h2,h3{font-weight:800}
+.capa{background:#ff3d7f;color:#1b1420;border-radius:16px;padding:9mm;margin-bottom:8mm}.capa h1{font-size:27pt;line-height:1.1}.capa p{margin-top:3mm;font-size:10pt;overflow-wrap:anywhere}
+section{break-after:page}section:last-child{break-after:auto}
+header{display:flex;align-items:baseline;gap:5mm;border-bottom:2.5px solid #ff3d7f;padding-bottom:2mm}h2{font-size:21pt;line-height:1.15;white-space:nowrap}header span{font-size:12.5pt;color:#5c4f63}
+h3{font-size:13.5pt;margin:5.5mm 0 2mm;break-after:avoid}.lei p,.furos p{margin-bottom:2.6mm;break-inside:avoid}.lei b{color:#b80f4c}
+.claro{background:#fff1d6;border-radius:12px;padding:4.5mm 5.5mm}
+.furos p{line-height:1.62}.furo{display:inline-block;width:33mm;border-bottom:1.6px solid #1b1420;line-height:1}.furo sup{font-size:8pt;color:#b80f4c}
+ol{padding-left:9mm}li{margin-bottom:2.6mm;break-inside:avoid;padding-left:1.5mm}li::marker{font-weight:800}li em{font-style:normal;color:#5c4f63;white-space:nowrap;margin-left:2mm}
+footer{font-size:10pt;color:#5c4f63;margin-top:6mm}
+.gab h3{margin:5mm 0 1.5mm;color:#b80f4c}.gab p{font-size:11pt;line-height:1.45;margin-bottom:1.6mm;break-inside:avoid}
